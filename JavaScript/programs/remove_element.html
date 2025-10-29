@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // method 1 imperative
+      let arr = [20, 40, 32, 43];
+      for (let i = 0; i < arr.length - 1; i++) {
+        arr[i] = arr[i + 1];
+      }
+      console.log(arr);
+
+      arr.length = arr.length - 1;
+      console.log(arr);
+
+      //method 2 destructuring
+
+      let [, ...rest] = arr;
+      console.log(rest);
+
+      //method 3 slice
+      let skip = arr.slice(0);
+      console.log(skip);
+    </script>
+  </body>
+</html>

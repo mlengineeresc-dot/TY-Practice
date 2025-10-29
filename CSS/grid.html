@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grid Layout</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0px;
+        padding: 0px;
+      }
+      body {
+        background-color: gray;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      #container {
+        height: 85vh;
+        width: 70vw;
+        display: grid;
+        grid-template-columns: repeat(4, auto);
+        grid-template-rows: auto auto auto;
+        /* grid-template-areas: ; */
+        gap: 10px;
+      }
+      #box1 {
+        
+        /* grid-row: 1/4;
+        grid-column: 1/2; */
+        /* row start/colum start/row end /column end  */
+        grid-area: 1/1/4/2;
+        background-color: aquamarine;
+      }
+      #box2 {
+        grid-area: 1/2/2/4;
+        background-color: aquamarine;
+      }
+      #box3 {
+        grid-area: 1/4/2/5;
+        background-color: aliceblue;
+      }
+      #box4 {
+        grid-area: 2/2/3/3;
+        background-color: aquamarine;
+      }
+      #box5 {
+        grid-area: 2/3/3/4;
+        background-color: aliceblue;
+      }
+      #box6 {
+        grid-area: 3/2/4/3;
+        background-color: aliceblue;
+      }
+      #box7 {
+        grid-area: 3/3/4/4;
+        background-color: aquamarine;
+      }
+      #box8 {
+        grid-area: 2/4/4/5;
+        background-color: aquamarine;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="container">
+      <div id="box1"></div>
+      <div id="box2"></div>
+      <div id="box3"></div>
+      <div id="box4"></div>
+      <div id="box5">5</div>
+      <div id="box6">6</div>
+      <div id="box7">7</div>
+      <div id="box8">8</div>
+    </div>
+  </body>
+</html>

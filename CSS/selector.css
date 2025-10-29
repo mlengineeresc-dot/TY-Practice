@@ -1,0 +1,14 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+h1{
+    color: blue;
+}
+.product{
+    border: 2px solid rgb(194, 150, 69);
+}
+h2,h3,p {
+    font-family: monospace;
+}

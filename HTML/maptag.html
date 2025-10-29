@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>World Map - Visible Areas</title>
+    <style>
+      .overlay {
+        position: absolute;
+        pointer-events: none; /* so clicks still go to <area> */
+        border: 2px dashed red; /* highlight */
+      }
+      .rect {
+        left: 70px;
+        top: 120px;
+        width: 110px;
+        height: 80px;
+      }
+      .circle {
+        left: 495px;
+        top: 175px;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+      }
+      .poly {
+        left: 400px;
+        top: 160px;
+        width: 120px;
+        height: 140px;
+        background: rgba(0, 0, 255, 0.2);
+      }
+    </style>
+  </head>
+  <body>
+    <h2>World Map - Clickable Areas</h2>
+
+    <div style="position: relative; display: inline-block">
+      <!-- Image with usemap -->
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/World_map_-_low_resolution.svg/800px-World_map_-_low_resolution.svg.png"
+        alt="World Map"
+        usemap="#worldmap"
+        width="800"
+        height="400"
+      />
+
+      <!-- Overlays (just for visualization) -->
+      <div class="overlay rect"></div>
+      <div class="overlay circle"></div>
+      <div class="overlay poly"></div>
+    </div>
+
+    <!-- Clickable map -->
+    <map name="worldmap">
+      <area shape="rect" coords="70,120,180,200" href="usa.html" alt="USA" />
+      <area shape="circle" coords="520,200,25" href="india.html" alt="India" />
+      <area
+        shape="poly"
+        coords="420,160,480,160,500,220,480,300,420,280,400,220"
+        href="africa.html"
+        alt="Africa"
+      />
+    </map>
+  </body>
+</html>

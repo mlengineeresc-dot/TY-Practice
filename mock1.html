@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+      }
+      form {
+        height: 100vh;
+        width: 55%;
+        background-color: aqua;
+        padding: 30px;
+      }
+
+      th {
+        border: 2px solid black;
+      }
+    </style>
+  </head>
+  <body>
+    <form action="" method="get">
+      <table>
+        <tr>
+          <th colspan="2"><h1>Student Registration Form</h1></th>
+        </tr>
+        <tr>
+          <td><label for="name">Name:</label></td>
+          <td>
+            <input
+              type="text"
+              placeholder="Enter full name"
+              name="name"
+              required
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="fname">Father's Name:</label></td>
+          <td><input type="text" name="fname" /></td>
+        </tr>
+        <tr>
+          <td><label for="mname">Mother's Name: </label></td>
+          <td><input type="text" name="mname" /></td>
+        </tr>
+        <tr>
+          <td><label for="pname">Phone Number:</label></td>
+          <td><input type="number" placeholder="617xxxxxxx" name="phone" /></td>
+        </tr>
+        <tr>
+          <td>
+            <label for="email">Email:</label>
+          </td>
+          <td>
+            <input type="email" placeholder="sample@example.com" name="email" />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="gender">Gender:</label></td>
+          <td>
+            <input type="radio" name="gen" value="male" />Male
+            <input type="radio" name="gen" value="female" />Female
+            <input type="radio" name="gen" value="Others" />Others
+          </td>
+        </tr>
+        <tr>
+          <td><label for="dob">Date Old Birth:</label></td>
+          <td>
+            <input type="text" size="8px" name="day" />-
+            <input type="text" size="8px" name="month" /> -
+            <input type="text" size="8px" name="year" /> (dd-mm-yyyy)
+          </td>
+        </tr>
+        <tr>
+          <td><label for="address">Address</label></td>
+          <td>
+            <input
+              type="text"
+              placeholder="Street - House - Road"
+              name="address"
+            />
+          </td>
+        </tr>
+        <tr>
+          <td><label for="bgrp">Blood Group</label></td>
+          <td>
+            <select name="bgrp" id="">
+              <option value="select">Select</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="dept">Department</label></td>
+          <td>
+            <input type="radio" name="dept" value="cse" /> CSE
+            <input type="radio" name="dept" value="eee" />EEE
+            <input type="radio" name="dept" value="bba" />BBA
+          </td>
+        </tr>
+        <tr>
+          <td><label for="course">Course</label></td>
+          <td>
+            <input type="checkbox" name="corse" value="c" /> C
+            <input type="checkbox" /> C++
+            <input type="checkbox" name="corse" value="java" /> JAVA
+            <input type="checkbox" value="AI" /> AI
+            <input type="checkbox" name="corse" value="ML" /> Machine learning
+            <input type="checkbox" name="corse" value="robotics" /> Robotics
+          </td>
+        </tr>
+        <tr>
+          <td><label for="photo">Photo</label></td>
+          <td><input type="file" /></td>
+        </tr>
+      </table>
+      <br />
+
+      <a href="">Submit</a>
+      <button>submit</button>
+    </form>
+  </body>
+</html>

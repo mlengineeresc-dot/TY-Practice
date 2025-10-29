@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form action="">
+      <label for="name">Name:</label>
+      <input
+        type="text"
+        required
+        minlength="4"
+        maxlength="10"
+        placeholder="Enter your name"
+        id="name"
+        value=" cv"
+        autofocus
+        size="200"
+      />
+      <label for="email">Email:</label>
+      <input type="email" placeholder="Enter email ID" size="25px" autofocus />
+      <br />
+      <br />
+      <label for="password">Password:</label>
+      <input type="password" required pattern="{a-zA-Z}[4]{!&$%}[2]" />
+      <br />
+      <br />
+      <label for="telephone">Phone</label>
+      <input type="tel" max="10" /><br /><br />
+      <label for="">URL</label>
+      <input type="url" />
+      <br /><br />
+      <label for="gender">Gender</label>
+      <input type="radio" name="gender" />Male
+      <input type="radio" name="gender" /> Female
+      <input type="radio" name="gender" />Others
+      <br />
+      <br />
+      <label for="hobbies">Hobbies</label>
+      <input type="checkbox" />Reading
+      <input type="checkbox" name="" id="" />Coding
+      <input type="checkbox" name="" id="" />Cooking <br /><br />
+      <label for="date">Date</label>
+      <input type="date" name="" id="" />
+      <br /><br />
+      <label for="">Select Date-Time</label>
+      <input type="datetime-local" name="" id="" />
+      <br /><br />
+      <label for="">Select Month</label>
+      <input type="month" />
+      <br /><br />
+      <label for="">Select Week</label>
+      <input type="week" />
+      <br /><br />
+      <label for="color">Fav color</label>
+      <input type="color" name="" id="" />
+      <br /><br />
+      <label for="">Choose File</label>
+      <input type="file" accept=".pdf" />
+    </form>
+  </body>
+</html>

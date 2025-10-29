@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>shallow</title>
+  </head>
+  <body>
+    <script>
+      //copy with {...spread}
+      let obj = {
+        name: "Muhammad",
+        age: 2,
+      };
+
+      let obj1 = { ...obj };
+      console.log(obj);
+      obj1.name = "muzamil";
+      console.log(obj1);
+      console.log(obj);
+
+      //copy with Object.assign()
+
+      let subject = {
+        name: "Js",
+        author: "Brenden Eich",
+      };
+      console.log(subject);
+
+      let copy = Object.assign({}, subject);
+      console.log(copy);
+    </script>
+  </body>
+</html>

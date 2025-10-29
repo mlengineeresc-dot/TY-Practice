@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>closures</title>
+  </head>
+  <body>
+    <script>
+      function outer() {
+        console.log("outer function started");
+        let a = 10;
+        return function inner() {
+          console.log("inner function value", a);
+        };
+      }
+      let res = outer();
+      console.log(res());
+      console.log(res());
+    </script>
+  </body>
+</html>

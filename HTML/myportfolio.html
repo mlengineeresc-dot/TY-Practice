@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Suriya's portfolio showcasing projects, skills, and contact details."
+    />
+    <meta property="og:title" content="suriya parveen - Portfolio" />
+    <meta
+      property="og:description"
+      content="Explore my web development projects, skills, and contact details."
+    />
+    <title>My Portfolio</title>
+  </head>
+  <body>
+    <header>
+      <h1>M Suriya Parveen</h1>
+      <nav>
+        <ul>
+          <li><a href="#about" tabindex="1">About Me</a></li>
+          <li><a href="#skills" tabindex="2">Skills</a></li>
+          <li><a href="#hobbies" tabindex="3">Hobbies</a></li>
+          <li><a href="#projects" tabindex="4">Projects</a></li>
+          <li><a href="#media" tabindex="5">Media</a></li>
+          <li><a href="#contact" tabindex="6">Contact</a></li>
+        </ul>
+      </nav>
+      <hr />
+    </header>
+    <main>
+      <section id="about">
+        <h2>About Me</h2>
+        <img
+          src="./user.jpg"
+          alt="User image"
+          height="150px"
+          width="150px"
+          loading="lazy"
+        />
+        <p>
+          I'm Suriya, a front-end developer focused on building accessible,
+          semantic web experiences. I enjoy turning ideas into clean, responsive
+          pages and learning new web technologies.
+        </p>
+        <ul>
+          <li>
+            Proficient in frontend development using React, and JavaScript
+          </li>
+          <li>
+            Focus on responsive design, performance optimization, and
+            cross-device user experience
+          </li>
+          <li>Strong skills in clean, optimized code writing</li>
+          <li>Translate design concepts into interactive user interfaces</li>
+          <li>
+            Skilled in issue-solving, troubleshooting, and robust application
+            functionality
+          </li>
+          <li>
+            Adherence to HTML5 and CSS3 best practices for user- friendly UI
+          </li>
+          <li>
+            Expertise in state management with Redux, Redux Toolkit, Redux
+            Thunk.
+          </li>
+          <li>
+            Actively engage in code reviews and foster effective team
+            Collaboration
+          </li>
+        </ul>
+      </section>
+      <hr />
+      <section id="skills">
+        <h2>Skills</h2>
+
+        <ol>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>Javascript</li>
+          <li>React</li>
+          <li>Java</li>
+          <li>JDBC</li>
+          <li>Hibernate</li>
+          <li>SQL</li>
+        </ol>
+      </section>
+      <hr />
+      <section id="hobbies">
+        <h2>Hobbies</h2>
+        <ul>
+          <li>Reading</li>
+          <li>Sports</li>
+          <li>Cooking</li>
+          <li>Gardening</li>
+        </ul>
+      </section>
+      <hr />
+      <section id="projects">
+        <h2>Projects</h2>
+        <table border="1">
+          <thead>
+            <tr>
+              <th>Project Name</th>
+              <th>Year</th>
+              <th>Description</th>
+              <th>Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>BMW</td>
+              <td>2024</td>
+              <td>
+                <pre>
+                A static clone of the official BMW website showcasing homepage
+                layout, navigation, and car showcase sections.</pre
+                >
+              </td>
+              <td><a href="./bmw/bmw.html" loading="lazy">bmw.com</a></td>
+            </tr>
+            <tr>
+              <td>Apple</td>
+              <td>2025</td>
+              <td>
+                <pre>
+                Recreated Apple’s landing page using semantic HTML elements to
+                practice clean structure and accessibility.
+                </pre>
+              </td>
+              <td><a href="./apple/main.html" loading="lazy">apple.in</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <hr />
+      <section id="media">
+        <h2>Media</h2>
+        <p>Welcome to my Portfolio.</p>
+        <h3>This is for video Introduction</h3>
+
+        <video
+          src="./bmw/167659-837413029_small.mp4"
+          controls
+          muted
+          height="400px"
+          width="400px"
+        ></video>
+        <br />
+        <h3>This is for audio Introduction</h3>
+
+        <audio src="./eona-emotional-ambient-pop-351436.mp3" controls></audio>
+      </section>
+      <hr />
+      <section id="contact">
+        <h2>Contact</h2>
+        <form action="">
+          <fieldset>
+            <legend>Contact Information</legend>
+            <table>
+              <tr>
+                <td><label for="name">Full Name:</label></td>
+                <td>
+                  <input
+                    type="text"
+                    id="name"
+                    name="full name"
+                    placeholder="enter your full name"
+                    required
+                    minlength="4"
+                    maxlength="12"
+                    tabindex="7"
+                  />
+                </td>
+              </tr>
+              <tr>
+                <td><label for="email">Email:</label></td>
+                <td>
+                  <input
+                    type="email"
+                    placeholder="your.email@example.com"
+                    pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"
+                    required
+                    tabindex="8"
+                  />
+                </td>
+              </tr>
+              <tr>
+                <td><label for="feedback">Feedback </label></td>
+                <td>
+                  <textarea
+                    name=""
+                    id="feedback"
+                    rows="3"
+                    cols="4"
+                    tabindex="9"
+                  ></textarea>
+                </td>
+              </tr>
+            </table>
+            <button type="submit" aria-label="submit button" tabindex="10">
+              Submit
+            </button>
+          </fieldset>
+        </form>
+      </section>
+      <aside>
+        <h3>Connect and Follow</h3>
+        <ul>q 
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">GitHub</a></li>
+        </ul>
+      </aside>
+    </main>
+    <hr />
+    <footer>
+      <p><strong>&copy; 2025 suriya parveen. All rights reserved.</strong></p>
+      <address>
+        <p>
+          <strong>Contact Information:</strong><br />
+          Email:
+          <a href="mailto:mlengineer.esc@gmail.com">mlengineer.esc@gmail.com</a>
+          | Phone: <a href="tel:+91-9502342341">+91-9502342341</a> |
+        </p>
+      </address>
+    </footer>
+  </body>
+</html>

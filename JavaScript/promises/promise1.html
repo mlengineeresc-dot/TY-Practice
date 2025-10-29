@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let prom1 = new Promise((a, b) => {
+        setTimeout(() => {
+          if (false) {
+            a("positive response from prom1");
+          } else {
+            b("negative response");
+          }
+        }, 3000);
+      });
+
+      let prom2 = new Promise((c, d) => {
+        setTimeout(() => {
+          if (true) {
+            c("positive response from prom 2");
+          } else {
+            d("negative response");
+          }
+        }, 1000);
+      });
+      let prom3 = new Promise((e, f) => {
+        setTimeout(() => {
+          if (true) {
+            e("positive response from prom 3");
+          } else {
+            f("negative response");
+          }
+        }, 1000);
+      });
+      Promise.allSettled([prom1, prom2, prom3])
+        .then((res) => console.log(res))
+        .catch(() => console.log("fail"));
+
+      //   function user1() {
+      //     return new Promise((res, rej) => {
+      //       setTimeout(() => {
+      //         if (true) {
+      //           res("user1 details");
+      //         } else {
+      //           rej("failed to fetch user1 details");
+      //         }
+      //       }, 3000);
+      //     });
+      //   }
+      //   function user2() {
+      //     return new Promise((res, rej) => {
+      //       setTimeout(() => {
+      //         if (false) {
+      //           res("user2 details");
+      //         } else {
+      //           rej("failed to fetch user2 details");
+      //         }
+      //       }, 5000);
+      //     });
+      //   }
+      //   function user3() {
+      //     return new Promise((res, rej) => {
+      //       setTimeout(() => {
+      //         if (true) {
+      //           res("user3 details");
+      //         } else {
+      //           rej("failed to fetch user3 details");
+      //         }
+      //       }, 1000);
+      //     });
+      //   }
+      //   Promise.allSettled([user1(), user2(), user3()])
+      //     .then((res) => console.log(res))
+      //     .catch(() => console.log("fail"));
+    </script>
+  </body>
+</html>

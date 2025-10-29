@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .container {
+        display: grid;
+        grid-template-areas: "header header header" "aside aside main" "section section main  ";
+        background-color: antiquewhite;
+        height: 500px;
+      }
+      #item1 {
+        grid-area: header;
+        border: 2px solid;
+      }
+      #item2 {
+        grid-area: main;
+        border: 2px solid;
+      }
+      #item3 {
+        grid-area: aside;
+        border: 2px solid;
+      }
+      #item4 {
+        grid-area: section;
+        border: 2px solid;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div id="item1">Header</div>
+      <div id="item2">main</div>
+      <div id="item3">aside</div>
+      <div id="item4"></div>
+    </div>
+  </body>
+</html>

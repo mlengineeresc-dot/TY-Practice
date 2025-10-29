@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flex Layout</title>
+    <style>
+      #container {
+        height: 50vh;
+        width: 700px;
+        display: flex;
+        justify-content: start;
+        align-items: baseline;
+        /* flex-wrap: wrap; */
+        gap: 10px;
+        /* flex-direction: column; */
+      }
+      div {
+        border: 2px solid black;
+        height: 100px;
+        width: 200px;
+      }
+      #box1 {
+        flex-grow: 2;
+      }
+      #box11 {
+        flex-shrink: 1;
+      }
+      #box2 {
+        flex-basis: 20px;
+      }
+
+      table,
+      th,
+      td {
+        border: 1px solid #333;
+      }
+      tbody tr:nth-child(odd) {
+        background-color: #af47ff;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="container">
+      <div id="box1"><h1>hello</h1></div>
+      <div id="box2"><h2>flex</h2></div>
+      <div id="box3"></div>
+      <div id="box4"></div>
+      <div id="box5"></div>
+      <div id="box6"></div>
+      <div id="box7"></div>
+      <div id="box8"></div>
+      <div id="box9"></div>
+      <div id="box10"></div>
+      <div id="box11"></div>
+          <div id="box3"></div>
+      <div id="box4"></div>
+      <div id="box5"></div>
+      <div id="box6"></div>
+      <div id="box7"></div>
+      <div id="box8"></div>
+      <div id="box9"></div>
+      <div id="box10"></div>
+      <div id="box11"></div>    <div id="box3"></div>
+      <div id="box4"></div>
+      <div id="box5"></div>
+      <div id="box6"></div>
+      <div id="box7"></div>
+      <div id="box8"></div>
+      <div id="box9"></div>
+      <div id="box10"></div>
+      <div id="box11"></div>    <div id="box3"></div>
+      <div id="box4"></div>
+      <div id="box5"></div>
+      <div id="box6"></div>
+      <div id="box7"></div>
+      <div id="box8"></div>
+      <div id="box9"></div>
+      <div id="box10"></div>
+      <div id="box11"></div>
+    </div>
+    <br /><br />
+
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Name</th>
+          <th scope="col">Age</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Flavio</th>
+          <td>36</td>
+        </tr>
+        <tr>
+          <th scope="row">Roger</th>
+          <td>7</td>
+        </tr>
+        <tr>
+          <th scope="row">Roger</th>
+          <td>7</td>
+        </tr>
+        <tr>
+          <th scope="row">Roger</th>
+          <td>7</td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>

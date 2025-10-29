@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //deep copy with structuredclone()
+      let details = {
+        name: "person1",
+        addr: {
+          city: "bnglr",
+        },
+      };
+      
+      let deep = structuredClone(details);
+      console.log(details);
+      console.log(deep);
+
+      deep.name = "person2";
+      deep.addr.city = "dharwad";
+
+      console.log(details);
+      console.log(deep);
+
+    </script>
+  </body>
+</html>

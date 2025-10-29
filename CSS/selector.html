@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Catalog</title>
+  <link rel="stylesheet" href="./selector.css">
+</head>
+<body>
+
+  <!-- Header with navigation -->
+  <header>
+    <h1>My Online Store</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html" target="_self">Home</a></li>
+        <li><a href="products.html" target="_self">Products</a></li>
+        <li><a href="about.html" target="_blank">About</a></li>
+        <li><a href="contact.html" target="_blank">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Sale Banner -->
+  <section id="sale-banner">
+    <h2>🔥 Big Sale - Up to 50% Off!</h2>
+    <p>Grab your favorite items at half price.</p>
+  </section>
+
+  <!-- Search and Filters -->
+  <section>
+    <h2>Search & Filters</h2>
+    <form>
+      <label>Search: <input type="text" name="search" placeholder="Search products..."></label><br><br>
+
+      <label><input type="checkbox" name="category" value="electronics"> Electronics</label>
+      <label><input type="checkbox" name="category" value="clothing"> Clothing</label>
+      <label><input type="checkbox" name="category" value="books"> Books</label><br><br>
+
+      <label><input type="radio" name="price" value="low"> Low Price</label>
+      <label><input type="radio" name="price" value="high"> High Price</label><br><br>
+
+      <button type="submit">Apply Filters</button>
+    </form>
+  </section>
+
+  <!-- Product List -->
+  <main>
+    <h2>Available Products</h2>
+
+    <div class="product">
+      <h3>Smartphone</h3>
+      <p>Latest model with amazing features.</p>
+      <img src="images/phone.jpg" alt="Smartphone">
+      <p>Price: $500</p>
+    </div>
+
+    <div class="product">
+      <h3>Headphones</h3>
+      <p>Noise cancelling, wireless design.</p>
+      <img src="images/headphones.jpg" alt="Headphones">
+      <p>Price: $120</p>
+    </div>
+
+    <div class="product">
+      <h3>Novel Book</h3>
+      <p>Bestselling fiction of the year.</p>
+      <img src="images/book.jpg" alt="Book">
+      <p>Price: $25</p>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 My Online Store</p>
+    <address>Contact: info@mystore.com</address>
+  </footer>
+
+</body>
+</html>

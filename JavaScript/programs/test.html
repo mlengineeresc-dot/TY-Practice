@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      function factorial(n) {
+        console.log("Entering factorial with n =", n);
+
+        // Base case
+        if (n === 0 || n === 1) {
+          console.log("Base case reached with n =", n);
+          return 1;
+        }
+
+        // Recursive case
+        let result = n * factorial(n - 1);
+        console.log(`Returning ${result} for n = ${n}`);
+        return result;
+      }
+
+      console.log("Final Result:", factorial(4));
+    </script>
+  </body>
+</html>

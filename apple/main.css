@@ -1,0 +1,690 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+body {
+  background-color: #f5f5f7;
+}
+nav {
+  height: 44px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  z-index: 3;
+  background-color: #f5f5f7;
+  position: relative;
+}
+#nav-ul {
+  width: 65%;
+  height: inherit;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style: none;
+  padding: 0 20px;
+}
+
+li {
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  height: inherit;
+  cursor: pointer;
+}
+.test,
+.mac,
+.iphone,
+.ipad,
+.support,
+.watch,
+.airpods,
+.tvH,
+.entertain,
+.accessories {
+  display: none;
+  position: absolute;
+  top: 42px;
+  left: 0;
+  width: 100%;
+  height: 400px;
+  background-color: #f5f5f7;
+}
+.store_container {
+  width: 65%;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  padding-top: 30px;
+  padding-left: 210px;
+}
+.fa-user,
+.fa-brands {
+  font-size: 18px;
+}
+
+.li-1:hover .test,
+.li-2:hover .mac,
+.li-3:hover .ipad,
+.li-4:hover .iphone,
+.li-5:hover .watch,
+.li-6:hover .airpods,
+.li-7:hover .tvH,
+.li-8:hover .entertain,
+.li-9:hover .accessories,
+.li-10:hover .support {
+  display: block;
+}
+
+.slider-top {
+  height: 54px;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation-name: slidetop;
+  animation-duration: 1.5s;
+  width: 100%;
+  position: absolute;
+}
+
+@keyframes slidetop {
+  0% {
+    visibility: hidden;
+    top: 0px;
+  }
+  100% {
+    visibility: visible;
+    top: 6%;
+  }
+}
+#content1 {
+  font-size: 26px;
+}
+.sec1 {
+  height: 250px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  /* border: 2px solid black; */
+}
+.sec1-wrap {
+  height: inherit;
+  width: 80%;
+
+  /* border: 2px solid black; */
+  display: flex;
+}
+.sec1-left {
+  height: inherit;
+  width: 50%;
+  color: #6e6e73;
+  font-size: 48px;
+  font-weight: 800;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding-top: 100px;
+
+  /* border: 2px solid black; */
+}
+a {
+  padding-left: 20px;
+}
+a:link {
+  text-decoration: none;
+}
+a:visited {
+  color: black;
+}
+a:hover {
+  text-decoration: 1px solid underline;
+}
+.sec1-right {
+  /* border: 2px solid black; */
+  height: inherit;
+  width: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  flex-direction: column;
+  gap: 20px;
+  padding-top: 100px;
+}
+.sec1-right-text {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  gap: 20px;
+}
+.sec2-wrap {
+  height: 200px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.sec2 {
+  display: grid;
+  grid-template-columns: auto auto auto auto auto auto auto auto auto;
+  grid-template-rows: auto;
+  height: 200px;
+  width: 80%;
+  place-items: center;
+  padding: 16px 0px 40px;
+}
+.sec2-items {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+#sec2-img {
+  height: 78px;
+  width: 120px;
+}
+.sec3 {
+  height: 40px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.sec4 {
+  height: 530px;
+  width: 100%;
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  /* white-space: nowrap; */
+  scrollbar-width: none;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  padding-left: 120px;
+  /* overflow: hidden; */
+}
+.sec4-img {
+  height: 530px;
+  width: 400px;
+  background-size: cover;
+  /* border-radius: 5%; */
+  border-radius: 5px;
+  flex-shrink: 0;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  transition: transform 0.4s;
+  margin: 16px 0;
+}
+.sec4-img:hover {
+  transform: scale(1.01);
+}
+
+.sec4-img1 {
+  background-image: url(./sec1/store-card-40-iphone-16-pro-202409.jpg);
+  color: white;
+}
+.sec4-img-content {
+  height: 170px;
+  width: 340px;
+  font-family: sans-serif;
+  font-size: 20px;
+  margin-top: 40px;
+}
+.sec9-img-content {
+  height: 150px;
+  padding-top: 40px;
+  font-family: sans-serif;
+  font-size: 20px;
+  padding-left: 30px;
+}
+
+.sec4-img2 {
+  background-image: url(./sec1/store-card-40-bts-offer-featured-202505_GEO_IN.jpg);
+}
+.sec4-img3 {
+  background-image: url(./sec1/store-card-40-macbook-air-202503.jpg);
+}
+.sec4-img4 {
+  background-image: url(./sec1/store-card-40-ipad-air-202503.jpg);
+}
+.sec4-img5 {
+  background-image: url(./sec1/store-card-40-watch-s10-202409.jpg);
+}
+.sec4-img6 {
+  background-image: url(./store-card-40-waystobuy-202409_GEO_IN.jpg);
+}
+.sec4-img7 {
+  background-image: url(./sec1/store-card-40-ipad-202503_GEO_IN.jpg);
+}
+.sec4-img8 {
+  background-image: url(./sec1/store-card-40-mac-studio-202503.jpg);
+}
+.sec4-img9 {
+  background-image: url(./sec1/store-card-40-iphone-16-202409_GEO_IN.jpg);
+  color: white;
+}
+.sec4-img10 {
+  background-image: url(./sec1/store-card-40-watch-ultra-202409_GEO_IN.jpg);
+  color: white;
+}
+.sec4-img11 {
+  background-image: url(./sec1/store-card-40-watch-bands-202503.jpg);
+}
+.sec4-img12 {
+  background-image: url(./sec1/store-card-40-iphone-16e-202502_GEO_IN.jpg);
+}
+.sec5,
+.sec17 .sec11,
+.sec10,
+.sec14,
+.sec16,
+.sec17 {
+  height: 40px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+#sec5-p,
+#sec17-p,
+#sec3-p,
+#sec11-p,
+#sec10-p,
+#sec14-p,
+#sec16-p,
+#sec17-p {
+  height: 40px;
+  width: 85%;
+  font-size: 28px;
+  font-family: sans-serif;
+}
+
+.sec6 {
+  height: 530px;
+  width: 100%;
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  scrollbar-width: none;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  padding-left: 120px;
+}
+.sec6-img {
+  height: 530px;
+  width: 500px;
+  background-size: cover;
+  border-radius: 5%;
+  flex-shrink: 0;
+  background-position: center;
+  transition: transform 0.4s;
+  padding-top: 30px;
+}
+.sec6-img-content {
+  padding-top: 30px;
+  padding-left: 10px;
+}
+.sec6-img:hover {
+  transform: scale(1.01);
+}
+
+.sec6-img1 {
+  background-image: url(./sec2/img1.jpg);
+}
+.sec6-img2 {
+  background-image: url(./sec2/img2.jpg);
+}
+.sec6-img3 {
+  background-image: url(./sec2/img3.jpg);
+}
+.sec6-img4 {
+  background-image: url(./sec2/img4.jpg);
+  color: #f5f5f7;
+}
+.sec6-img5 {
+  background-image: url(./sec2/img5.jpg);
+}
+.sec6-img6 {
+  background-image: url(./sec2/img6.jpg);
+}
+
+.sec8 {
+  height: 250px;
+  width: 100%;
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  scrollbar-width: none;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  padding-left: 120px;
+}
+.sec8-item {
+  height: 250px;
+  width: 300px;
+  background-size: cover;
+  border-radius: 5%;
+  flex-shrink: 0;
+  background-position: center;
+  transition: trasform 0.4s;
+  background-color: white;
+}
+.sec8-item:hover {
+  transform: scale(1.01);
+}
+.fa-credit-card,
+.fa-arrow-right-arrow-left,
+.fa-face-grin-wide {
+  padding: 30px 40px;
+  font-size: 40px;
+}
+
+.sec9 {
+  height: 530px;
+  width: 100%;
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  scrollbar-width: none;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  padding-left: 120px;
+}
+.sec9-img {
+  height: 500px;
+  width: 320px;
+  background-size: cover;
+  border-radius: 5%;
+  flex-shrink: 0;
+  background-position: center;
+  transition: transform 0.4s;
+  background-color: white;
+}
+.sec9-img:hover{
+    transform: scale(1.01);
+}
+.sec9-img1 {
+  background-image: url(./sec3/img1.jpg);
+  height: 500px;
+  width: 400px;
+}
+.sec9-img2,
+.sec9-img3 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 320px;
+  background-color: white;
+}
+.sec9-container1 {
+  height: 230px;
+  width: 230px;
+  /* background-image: url(./sec3/img2.jpg); */
+}
+.sec9-container2 {
+  height: 170px;
+  width: 230px;
+  font-size: 18px;
+  font-weight: 500;
+  font-family: sans-serif;
+}
+.sec9-container2-content {
+  height: 30px;
+  width: inherit;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  padding: 30px 0px;
+}
+.colors {
+  height: 12px;
+  width: 12px;
+  border-radius: 50%;
+}
+.clr1 {
+  background-color: rgb(147, 147, 199);
+}
+.clr2 {
+  background-color: pink;
+}
+.clr3 {
+  background-color: rgb(149, 222, 222);
+}
+.clr4 {
+  background-color: red;
+}
+.clr5 {
+  background-color: yellow;
+}
+.clr6 {
+  background-color: rgb(114, 114, 214);
+}
+
+.sec9-img10 {
+  background-image: url(./sec3/img10.jpg);
+  width: 400px;
+}
+
+.sec12 {
+  height: 500px;
+  width: 100%;
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  scrollbar-width: none;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  padding-left: 120px;
+}
+.sec12-img {
+  height: 500px;
+  width: 320px;
+  background-size: cover;
+  border-radius: 5%;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  background-position: center;
+  background-color: white;
+}
+.sec12-img1 {
+  background-image: url(./sec4/img1.jpg);
+  height: 500px;
+  width: 340px;
+}
+.sec12-img-content {
+  height: 400px;
+  width: 230px;
+}
+.sec12-img-content1 {
+  height: 230px;
+  width: 230px;
+  background-image: url(./sec4/img2.jpg);
+  background-size: cover;
+}
+.sec12-img3-content1 {
+  background-image: url(./sec4/img3.jpg);
+  background-size: cover;
+  height: 230px;
+  width: 230px;
+}
+.sec12-img4-content1 {
+  background-image: url(./sec4/img4.jpg);
+  background-size: cover;
+  height: 230px;
+  width: 230px;
+}
+.sec12-img5-content1 {
+  background-image: url(./sec4/img5.jpg);
+  background-size: cover;
+  height: 230px;
+  width: 230px;
+}
+.sec12-img6-content1 {
+  background-image: url(./sec4/img6.jpg);
+  background-size: cover;
+  height: 230px;
+  width: 230px;
+}
+.sec12-img7-content1 {
+  background-image: url(./sec4/img7.jpg);
+  background-size: cover;
+  height: 230px;
+  width: 230px;
+}
+.sec12-img8-content1 {
+  background-image: url(./sec4/img8.jpg);
+  background-size: cover;
+  height: 230px;
+  width: 230px;
+}
+.sec12-img9-content1 {
+  background-image: url(./sec4/img9.jpg);
+  background-size: cover;
+  height: 230px;
+  width: 230px;
+}
+.sec13 {
+  height: 500px;
+  width: 100%;
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  scrollbar-width: none;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  padding-left: 120px;
+}
+.sec13-img {
+  height: 500px;
+  width: 480px;
+  background-size: cover;
+  border-radius: 5%;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-position: center;
+}
+.sec13-img1 {
+  background-image: url(./sec5/img1.jpg);
+}
+.sec13-img2 {
+  background-image: url(./sec5/img2.jpg);
+}
+.sec13-img3 {
+  background-image: url(./sec5/img3.jpg);
+}
+.sec13-img4 {
+  background-image: url(./sec5/img4.jpg);
+}
+.sec13-img5 {
+  background-image: url(./sec5/img5.jpg);
+}
+.sec13-img6 {
+  background-image: url(./sec5/img6.jpg);
+}
+.sec15 {
+  height: 500px;
+  width: 100%;
+  display: flex;
+  gap: 10px;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  padding-left: 120px;
+}
+.sec15-img {
+  height: 500px;
+  width: 400px;
+  background-size: cover;
+  border-radius: 5%;
+}
+.sec15-img1 {
+  background-image: url(./img1.jpg);
+}
+.sec15-img2 {
+  background-image: url(./img2.jpg);
+}
+.sec19 {
+  height: 40px;
+  width: 85%;
+  margin-left: 120px;
+  display: flex;
+  justify-content: flex-start;
+  gap: 10px;
+  margin-bottom: 40px;
+  margin-top: 20px;
+}
+.sec19 button {
+  border: 1px solid #333;
+  background-color: transparent;
+  padding: 10px 20px;
+  border-radius: 999px; /* Fully rounded corners */
+  cursor: pointer;
+  font-size: 14px;
+  font-family: sans-serif;
+}
+.sec19 button:hover {
+  text-decoration: underline;
+  background-color: black;
+  color: white;
+}
+footer {
+  height: 1040px;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: column;
+  align-items: center;
+}
+.f-top {
+  height: 600px;
+  width: 65%;
+  color: #0000008f;
+  font-family: sans-serif;
+  font-size: 13px;
+  border-bottom: 1px solid gray;
+}
+.f-sec2 {
+  height: 20px;
+  width: 65%;
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+.f-sec3 {
+  height: 300px;
+  width: 65%;
+  display: flex;
+  justify-content: space-evenly;
+  gap: 20px;
+  /* border: 2px solid black; */
+  font-family: sans-serif;
+  color: #0000008f;
+  font-size: 13px;
+  margin-top: 15px;
+}
+#f-sec3-li {
+  padding-bottom: 10px;
+}
+#f-sec3-li:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}

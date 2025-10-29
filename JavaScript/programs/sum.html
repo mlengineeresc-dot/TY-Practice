@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //method1 loops
+      let arr = [20, 43, 64, 98, 67, 2, 34];
+      let total = arr[0];
+      for (let i = 1; i < arr.length; i++) {
+        total += arr[i];
+      }
+      console.log(total);
+
+      //method 2 using reduce
+      let sum = arr.reduce((acc, curr) => {
+        return acc + curr;
+      });
+      console.log(sum);
+
+      //method 3 for..of
+      let summation = 0;
+      for (let i of arr) {
+        summation += i;
+      }
+      console.log(summation);
+    </script>
+  </body>
+</html>

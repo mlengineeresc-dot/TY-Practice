@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animation</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      * {
+        padding: 0px;
+        margin: 0px;
+        box-sizing: border-box;
+      }
+      body {
+        display: flex;
+        height: 100vh;
+        justify-content: center;
+        align-items: center;
+      }
+      .fa-solid {
+        font-size: 50px;
+        position: absolute;
+        top: 100px;
+        left: 45px;
+        animation: move 5s linear;
+      }
+      .red:hover,
+      .green:hover,
+      .yellow:hover {
+        animation: change 5s linear;
+      }
+      #outer {
+        height: 500px;
+        border: 2px solid black;
+        width: 500px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        /* background-color: ; */
+      }
+      #inner {
+        height: 200px;
+        border: 2px solid black;
+        width: 300px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+      }
+      @keyframes change {
+        from {
+          transform: scale(1.1) rotate(45deg);
+        }
+        to {
+          transform: scale(1) rotate(0deg);
+        }
+      }
+
+      @keyframes move {
+        0% {
+          transform: translate(0px, 0px);
+        }
+        25% {
+          transform: translate(350px, 0px);
+        }
+        50% {
+          transform: translate(350px, 250px);
+        }
+        75% {
+          transform: translate(0px, 250px);
+        }
+        100% {
+          transform: translate(0px, 0px);
+        }
+      }
+      .colors {
+        height: 60px;
+        width: 60px;
+        border-radius: 50%;
+        border: 2px dashed black;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="outer">
+      <div id="inner">
+        <div><i class="fa-solid fa-car-side" style="color: #d4aa11"></i></div>
+        <div class="colors red" style="background-color: red"></div>
+        <div class="colors yellow" style="background-color: yellow"></div>
+        <div class="colors green" style="background-color: green"></div>
+      </div>
+    </div>
+  </body>
+</html>

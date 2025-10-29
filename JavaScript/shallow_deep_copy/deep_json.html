@@ -1,0 +1,58 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let obj1 = { a: 1, b: "hi" };
+      console.log(JSON.stringify(obj1));
+      // '{"a":1,"b":"hi"}'  ✅ valid JSON
+
+      let deep = JSON.parse(JSON.stringify(obj));
+      console.log(deep); // { a: 1, b: "hi" }
+
+      let obj = { greet: () => "hi" };
+      let copy = JSON.parse(JSON.stringify(obj));
+      console.log(copy); // {} ❌ function removed
+
+      let obj2 = { name: "A", age: undefined };
+      let copy1 = JSON.parse(JSON.stringify(obj2));
+      console.log(copy1); // { name: "A" } ❌ `age` removed
+
+      let obj3 = { [Symbol("id")]: 1, name: "B" };
+      let copy2 = JSON.parse(JSON.stringify(obj3));
+      console.log(copy2); // { name: "B" } ❌ symbol lost
+
+      let obj4 = { today: new Date() };
+      let copy3 = JSON.parse(JSON.stringify(obj4));
+      console.log(copy3);
+      // { today: "2025-09-26T04:42:00.000Z" } ✅ string, not Date
+
+      let obj5 = { date: new Date(), arr: [1, 2] };
+      let copy4 = structuredClone(obj5);
+      console.log(copy4); // { date: Date, arr: [1, 2] }
+    </script>
+  </body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    var b=2;
+    console.log(b);
+    
+    console.log(a);
+    
+    let a;
+  </script>
+</body>
+</html>
